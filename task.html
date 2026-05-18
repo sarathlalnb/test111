@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #parent2 {
+        position: relative;
+      }
+      .box {
+  height: 100px;
+  width: 100px;
+  border: 2px solid;
+  border-radius: 50%;
+}
+
+      #gray {
+        background-color: gray;
+        position: absolute;
+        left: 100px;
+      }
+      #yellow {
+        background-color: yellow;
+        position: absolute;
+        z-index: 2;
+        left: 40px;
+      }
+      #olive {
+        background-color: olive;
+        position: absolute;
+        z-index: 1;
+        left: 100px;
+        top: 40px;
+      }
+
+      #purple {
+        background-color: purple;
+        position: absolute;
+        left: 60px;
+        top: 30px;
+        z-index: -1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="parent2">
+      <div class="box" id="gray"></div>
+      <div class="box" id="yellow"></div>
+      <div class="box" id="olive"></div>
+      <div class="box" id="purple"></div>
+    </div>
+  </body>
+</html>
